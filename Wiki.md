@@ -1,4 +1,8 @@
 # Analyseren
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/1ad8ebe8-84b4-41e7-bb73-41c4943e7118)
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/44a53a48-085d-429f-a2ba-f24b2516e0e5)
+
+
 # Ontwerpen
 Ik heb een aantal schetsen gemaakt om te laten zien hoe mijn component gaat werken. Ook heb ik een breakdownschets gemaakt voor het component.
 ## Wireflow
