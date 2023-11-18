@@ -11,7 +11,7 @@ Ik heb een aantal schetsen gemaakt om te laten zien hoe mijn component gaat werk
 
 ## Breakdownschetsen
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/ee183f69-202a-401a-a45f-249712574a46" width="650" height="450"/>
-<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/6170319a-9369-4baf-8f6b-f541ca80ad0f" width="650" height="450"/>
+<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/6170319a-9369-4baf-8f6b-f541ca80ad0f" width="750" height="450"/>
 
 # Bouwen
 
