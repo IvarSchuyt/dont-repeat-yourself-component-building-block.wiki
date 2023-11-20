@@ -6,7 +6,8 @@ Ik begon met analyseren nadat we met ons team components hadden verdeeld onder e
 
 # Ontwerpen
 ## Morphological chart
-We hebben tijdens de les de opdracht gekregen om een morphological chart te maken. Dit was de eerste keer dat ik er van gehoord had. Ik had mijn component al gekozen dus ik kon snel aan de slag. Ik koos 4 variabelen: plaats op het scherm, animatie, soort interactie/button en type inhoud. Op basis hiervan vulde ik de 12 vakjes in en maakte ik 8 schetsen. Ik koos uiteindelijk tussen een combinatie van 1 en 7.
+We hebben tijdens de les de opdracht gekregen om een morphological chart te maken. Dit was de eerste keer dat ik er van gehoord had. Ik had mijn component al gekozen dus ik kon snel aan de slag. Ik koos 4 variabelen: plaats op het scherm, animatie, soort interactie/button en type inhoud. Op basis hiervan vulde ik de 12 vakjes in en maakte ik 8 schetsen. Ik koos uiteindelijk tussen een combinatie van 1 en 7; een fixed/sticky button die een chat uitklapt.
+
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/21e931f0-4b9f-4307-a748-e237f62dc33e" width="800" height="550"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/24a69ae6-00c3-41c0-a5df-5f359ccb6c56" width="800" height="600"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/dcadeaea-0bc8-4c33-b5d2-a9b9a2327021" width="800" height="550"/>
