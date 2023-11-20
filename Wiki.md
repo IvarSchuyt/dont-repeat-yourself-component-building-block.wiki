@@ -13,6 +13,8 @@ We hebben tijdens de les de opdracht gekregen om een morphological chart te make
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/dcadeaea-0bc8-4c33-b5d2-a9b9a2327021" width="800" height="550"/>
 
 ## Wireflow
+Hier heb ik de interactie en het uiterlijk van mijn component getekend. Ik heb twee verschillende opties gemaakt, omdat ik er nog niet uit was of ik een chatbot of gewoon een contactvenster ging maken. In de schetsen heb ik aangegeven wat klikbaar is door een rode cirkel.
+
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/61f04f27-7302-408d-9727-fb7b768a5888" width="650" height="450"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/145d681d-d33e-40d9-8b34-a49dec1a9494" width="650" height="450"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/9baad7f1-6e4f-4c4d-9269-bcf5ab7b7353" width="650" height="450"/>
