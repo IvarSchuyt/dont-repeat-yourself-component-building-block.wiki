@@ -4,9 +4,9 @@
 
 # Ontwerpen
 ## Morphological chart
-![IMG_0368](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/21e931f0-4b9f-4307-a748-e237f62dc33e)
-![IMG_0398](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/24a69ae6-00c3-41c0-a5df-5f359ccb6c56)
-![IMG_0399](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/dcadeaea-0bc8-4c33-b5d2-a9b9a2327021)
+<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/21e931f0-4b9f-4307-a748-e237f62dc33e" width="800" height="550"/>
+<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/24a69ae6-00c3-41c0-a5df-5f359ccb6c56" width="800" height="600"/>
+<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/dcadeaea-0bc8-4c33-b5d2-a9b9a2327021" width="800" height="550"/>
 
 Ik heb een aantal schetsen gemaakt om te laten zien hoe mijn component gaat werken. Ook heb ik een breakdownschets gemaakt voor het component.
 ## Wireflow
