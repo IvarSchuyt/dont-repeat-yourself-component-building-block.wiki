@@ -22,6 +22,7 @@ Ik heb een aantal schetsen gemaakt om te laten zien hoe mijn component gaat werk
 
 
 # Bouwen
+Mijn uiteindelijke idee was dus om een chat te maken, die je open en dicht kan klappen. Op mobiel is het fullscreen wanneer het geopend is, en op desktop neemt het ongeveer een derde van het beeld in beslag. Ik ben mobile-first begonnen met code en probeer vervolgens met JS de chat in- en uitklapbaar te maken.
 
 ## Component
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
