@@ -1,4 +1,6 @@
 # Analyseren
+Ik begon met analyseren nadat we met ons team components hadden verdeeld onder elkaar. Mijn component was 'chatbot' en ik ging vervolgens op internet kijken naar andere chatbots. Op basis van deze voorbeelden begon ik met het maken van een morphological chart.
+
 ![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/1ad8ebe8-84b4-41e7-bb73-41c4943e7118)
 ![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/44a53a48-085d-429f-a2ba-f24b2516e0e5)
 
