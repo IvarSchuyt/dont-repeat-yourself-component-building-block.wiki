@@ -26,5 +26,8 @@ Ik heb een aantal schetsen gemaakt om te laten zien hoe mijn component gaat werk
 ## Component
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
 
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/45a61692-2126-4708-97b8-12c6081e9bcc)
+
+
 # Integreren
 # Testen
