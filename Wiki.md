@@ -20,13 +20,16 @@ Hier heb ik de interactie en het uiterlijk van mijn component getekend. Ik heb t
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/9baad7f1-6e4f-4c4d-9269-bcf5ab7b7353" width="650" height="450"/>
 
 ## Breakdownschetsen
-Ook bij de breakdownschetsen heb ik nog twee opties opengehouden. Ik vond het bij het begin van de bouwfase fijn dat ik deze schetsen had gemaakt. Achteraf ben ik een klein beetje afgeweken van de verschillende elementen, maar het komt nog aardig overeen.
+Ook bij de breakdownschetsen heb ik nog twee opties opengehouden.
 
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/ee183f69-202a-401a-a45f-249712574a46" width="650" height="450"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/6170319a-9369-4baf-8f6b-f541ca80ad0f" width="800" height="450"/>
 
 # Bouwen
-Mijn uiteindelijke idee was dus om een chat te maken, die je open en dicht kan klappen. Op mobiel is het fullscreen wanneer het geopend is, en op desktop neemt het ongeveer een derde van het beeld in beslag. Ik ben mobile-first begonnen met code en probeer vervolgens met JS de chat in- en uitklapbaar te maken.
+Mijn uiteindelijke idee was dus om een chat te maken, die je open en dicht kan klappen. Op mobiel is het fullscreen wanneer het geopend is, en op desktop neemt het ongeveer een derde van het beeld in beslag. Ik ben mobile-first begonnen met code en probeer vervolgens met JS de chat in- en uitklapbaar te maken. 
+Na een hele tijd proberen lukte dit me jammer genoeg nog steeds niet. Ik vroeg Krijn om hulp en we beslisten dat het niet handig is om dit met JS te doen. Ten eerste werkt het gewoon niet en ten tweede is een component wat 100% afhankelijk is van JS niet progressively enhanced.
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f41d6a9c-5639-4aec-9aeb-3086ec60b4f3)
+
 
 ## Component
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
