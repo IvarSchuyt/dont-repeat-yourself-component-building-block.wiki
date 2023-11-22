@@ -43,7 +43,7 @@ Ik heb een folder voor components gemaakt met de route: src/lib/components. Hier
 
 De code van het component zag er uiteindelijk zo uit:
 
-```sveltekit
+```html
 <details class="desktop">
         <summary> Hulp nodig? </summary>
         <summary> Sluit chat </summary>
