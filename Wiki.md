@@ -27,16 +27,19 @@ Ook bij de breakdownschetsen heb ik nog twee opties opengehouden.
 
 # Bouwen
 Mijn uiteindelijke idee was dus om een chat te maken, die je open en dicht kan klappen. Op mobiel is het fullscreen wanneer het geopend is, en op desktop neemt het ongeveer een derde van het beeld in beslag. Ik ben mobile-first begonnen met code en probeer vervolgens met JS de chat in- en uitklapbaar te maken. 
+
 Na een hele tijd proberen lukte dit me jammer genoeg nog steeds niet. Ik vroeg Krijn om hulp en we beslisten dat het niet handig is om dit met JS te doen. Ten eerste werkt het gewoon niet en ten tweede is een component wat 100% afhankelijk is van JS niet progressively enhanced. Ik maakte op advies van Krijn het component opnieuw, maar dan op basis van het details element. Ik heb tijdens het bouwen een [artikel](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details) over details en een [artikel](https://www.scottohara.me/blog/2022/09/12/details-summary.html#:~:text=The%20open%20attribute%20of%20the,when%20absent%20the%20collapsed%20state.) over het 'open' attribuut van details.
 Deze oplossing had ook positief effect op de performance van het component. Het is me voor het eerst gelukt om 100% performance en 100% accessibility te krijgen.
-![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f41d6a9c-5639-4aec-9aeb-3086ec60b4f3)
 
+### Eerste versie 
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/45a61692-2126-4708-97b8-12c6081e9bcc)
+<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/86b4338e-d0c5-4315-9f3f-0fcf6c6266c5" width="700" height="375"/>
+
+### Tweede versie
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f41d6a9c-5639-4aec-9aeb-3086ec60b4f3)
 
 ## Component
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
-
-![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/45a61692-2126-4708-97b8-12c6081e9bcc)
-<img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/86b4338e-d0c5-4315-9f3f-0fcf6c6266c5" width="700" height="375"/>
 
 # Integreren
 # Testen
