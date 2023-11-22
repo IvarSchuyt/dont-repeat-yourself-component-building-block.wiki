@@ -41,5 +41,45 @@ Deze oplossing had ook positief effect op de performance van het component. Het 
 ## Component
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
 
+De code van het component zag er uiteindelijk zo uit:
+
+```sveltekit
+<details class="desktop">
+        <summary> Hulp nodig? </summary>
+        <summary> Sluit chat </summary>
+        
+        <div class="chat">
+            
+            <h3>Vragen over je betalingen?</h3>  
+            
+            <div class="conversation">
+                <article class="received">
+                    <p>Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?</p>
+                </article>
+                <article class="sent">
+                    <p>Hoe kan ik het tegoed van mijn pas opwaarderen?</p>
+                </article>
+                <article class="received">
+                    <p>Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?</p>
+                </article>
+                <article class="sent">
+                    <p>Hoe kan ik het tegoed van mijn pas opwaarderen?</p>
+                </article>
+            </div>
+            
+            <div>
+                <input type="text" placeholder="Typ hier je vraag">
+                <button type="button">
+                    <img src="src/lib/assets/send.svg" height="24" width="24" alt="stuur bericht" loading="lazy">
+                </button>  
+            </div>  
+            
+            
+        </div>
+        
+    </details>
+
+```
+
 # Integreren
 # Testen
