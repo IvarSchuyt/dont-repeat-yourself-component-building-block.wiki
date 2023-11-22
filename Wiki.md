@@ -20,7 +20,7 @@ Hier heb ik de interactie en het uiterlijk van mijn component getekend. Ik heb t
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/9baad7f1-6e4f-4c4d-9269-bcf5ab7b7353" width="650" height="450"/>
 
 ## Breakdownschetsen
-Ook bij de breakdownschetsen heb ik nog twee opties opengehouden.
+Ook bij de breakdownschetsen heb ik nog twee opties opengehouden. Achteraf ben ik hier compleet van afgeweken door problemen met JS, maar als je naar mijn [eerste versie](### Eerste versie) kijkt, zie je dat alles buiten JS wel gelukt was.
 
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/ee183f69-202a-401a-a45f-249712574a46" width="650" height="450"/>
 <img src="https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/6170319a-9369-4baf-8f6b-f541ca80ad0f" width="800" height="450"/>
