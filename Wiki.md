@@ -47,7 +47,10 @@ Deze oplossing had ook positief effect op de performance van het component. Het 
 ### Tweede versie
 ![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f41d6a9c-5639-4aec-9aeb-3086ec60b4f3)
 
-## Component
+### Derde versie
+Ik heb een expert code review gedaan bij Maikel gedaan. Hij wees me erop dat ik voor alle messages in de chat maar één atom hoef te gebruiken. Ook vertelde hij me dat mijn idee om een aparte pagina te maken voor de chatbot op mobiel geen goed idee is. De reden daarvoor is dat dit de 'flow' van de gebruiker belemmerd, omdat die nu ineens op een andere pagina is beland zonder te weten waarom.
+
+## Component inladen
 Ik heb een folder voor components gemaakt met de route: src/lib/components. Hierin heb ik een component aangemaakt door een bestand te maken genaamd ``Help.svelte``. Vervolgens heb ik in mijn pagina de component ingeladen door in het script: `` import Help from '$lib/components/Help.svelte';`` te zetten. Om het component op mijn pagina in te laden hoefde ik alleen ``<Help/>`` in te voeren.
 
 De code van het component zag er uiteindelijk zo uit:
