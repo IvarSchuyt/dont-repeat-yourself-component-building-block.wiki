@@ -56,36 +56,34 @@ Ik heb een folder voor components gemaakt met de route: src/lib/components. Hier
 De code van het component zag er uiteindelijk zo uit:
 
 ```html
-<details class="desktop">
+   <details class="desktop">
         <summary> Hulp nodig? </summary>
         <summary> Sluit chat </summary>
         
-        <div class="chat">
-            
+        <div class="chat">  
             <h3>Vragen over je betalingen?</h3>  
             
-            <div class="conversation">
-                <article class="received">
-                    <p>Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?</p>
-                </article>
-                <article class="sent">
-                    <p>Hoe kan ik het tegoed van mijn pas opwaarderen?</p>
-                </article>
-                <article class="received">
-                    <p>Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?</p>
-                </article>
-                <article class="sent">
-                    <p>Hoe kan ik het tegoed van mijn pas opwaarderen?</p>
-                </article>
-            </div>
+            <ul class="conversation">
+                <li class="received">
+                    Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?
+                </li>
+                <li class="sent">
+                    Hoe kan ik het tegoed van mijn pas opwaarderen?
+                </li>
+                <li class="received">
+                    Hoi! Ik ben de chatbot van oba.nl. Waar kan ik je mee helpen?
+                </li>
+                <li class="sent">
+                    Hoe kan ik het tegoed van mijn pas opwaarderen?
+                </li>
+            </ul>
             
-            <div>
+            <form>
                 <input type="text" placeholder="Typ hier je vraag">
                 <button type="button">
                     <img src="src/lib/assets/send.svg" height="24" width="24" alt="stuur bericht" loading="lazy">
                 </button>  
-            </div>  
-            
+            </form>  
             
         </div>
         
