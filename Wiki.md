@@ -94,7 +94,6 @@ De code van het component zag er uiteindelijk zo uit:
 
 ```
 
-# Integreren
 # Testen
 Toen ik mijn component aan Krijn liet zien, zag hij meteen een groot zwaktepunt. Hij deed een test en liet zien dat mijn component niet zonder JavaScript werkte. Hij gaf me meerdere voorbeelden van oplossingen. Toen ik besloot om het details element te gebruiken besefte ik dat mijn oude design erg lastig werd om te bouwen. Ik veranderde mijn plan en ging een wat simpeler component bouwen, zonder al te veel animatie.
 
