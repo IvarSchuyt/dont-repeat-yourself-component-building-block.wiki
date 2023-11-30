@@ -98,3 +98,6 @@ De code van het component zag er uiteindelijk zo uit:
 Toen ik mijn component aan Krijn liet zien, zag hij meteen een groot zwaktepunt. Hij deed een test en liet zien dat mijn component niet zonder JavaScript werkte. Hij gaf me meerdere voorbeelden van oplossingen. Toen ik besloot om het details element te gebruiken besefte ik dat mijn oude design erg lastig werd om te bouwen. Ik veranderde mijn plan en ging een wat simpeler component bouwen, zonder al te veel animatie.
 
 Ik heb na het bouwen van mijn component een lighthousetest en een 'tabtest' gedaan. Deze waren beide positief.
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f841a528-46b1-4020-88c7-3a6e86478ed9)
+![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/08d965de-9db2-47c7-8894-40cf570299db)
+
