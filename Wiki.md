@@ -1,10 +1,11 @@
 # Analyseren
-## User story: "Als oba-lid wil ik op zoveel mogelijk pagina's zo snel mogelijk geholpen worden als ik ergens niet uit kom.".
-### DOD
+## OD
 * Je hebt een breakdownschets met uitleg hoe je in het component responsive design, progressive enhancement, performance en toegankelijkheid toepast
 * Je hebt een component gebouwd op basis van web standaarden, progressive enhancement, toegankelijkheid, responsive design en performance
 * Je het het component getest op toegankelijkheid, performance en responsive design, en de bevindingen gedocumenteerd in de wiki
 * Je hebt een gebruikerstest gedaan, en de bevindingen gedocumenteerd in de wiki
+### User story: "Als oba-lid wil ik op zoveel mogelijk pagina's zo snel mogelijk geholpen worden als ik ergens niet uit kom.".
+
 
 Ik begon met analyseren nadat we met ons team components hadden verdeeld onder elkaar. Mijn component was 'chatbot' en ik ging vervolgens op internet kijken naar andere chatbots. Op basis van deze voorbeelden begon ik met het maken van een morphological chart.
 
