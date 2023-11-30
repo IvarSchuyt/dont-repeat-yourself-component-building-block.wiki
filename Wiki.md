@@ -100,4 +100,4 @@ Toen ik mijn component aan Krijn liet zien, zag hij meteen een groot zwaktepunt.
 Ik heb na het bouwen van mijn component een lighthousetest en een 'tabtest' gedaan. Deze waren beide positief.
 ![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/f841a528-46b1-4020-88c7-3a6e86478ed9)
 ![image](https://github.com/IvarSchuyt/dont-repeat-yourself-component-building-block/assets/112855849/08d965de-9db2-47c7-8894-40cf570299db)
-
+Op de laatste foto zie je dat je naar het inputveld kan tabben. Je kan ook de chat openen/sluiten en de button gebruiken met tab.
